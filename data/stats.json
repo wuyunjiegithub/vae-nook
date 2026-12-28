@@ -1,0 +1,109 @@
+{
+  "generatedAt": "2026-12-27T13:50:47.934Z",
+  "dataSources": {
+    "metadataAndCovers": "Apple iTunes Public Lookup API (artistId=601736777)",
+    "lyrics": "LRCLIB Open Synced Lyrics API (https://lrclib.net)",
+    "articles": "许嵩新浪博客公开随笔目录、摄影随笔集《海上灵光》及专辑官方概念资料整理"
+  },
+  "totals": {
+    "studioAlbums": 9,
+    "earlyEPs": 1,
+    "totalSongs": 131,
+    "albumAndEpTracks": 90,
+    "standaloneSingles": 41,
+    "songsWithOfficialCoverUrl": 128,
+    "songsWithOfficial30sPreview": 128,
+    "songsWithSyncedLyrics": 92,
+    "songsWithPlainLyrics": 2,
+    "songsMissingLyrics": 37,
+    "articles": 8
+  },
+  "qualityChecks": {
+    "albumCoverInheritanceViolations": 0,
+    "allSongsHaveDuration": true,
+    "allSongsHaveIntro": true,
+    "allSongsHaveSource": true
+  },
+  "albumBreakdown": [
+    {
+      "id": "qinglvzhuang-ep",
+      "title": "情侣装",
+      "year": 2008,
+      "type": "EP",
+      "trackCount": 6,
+      "hasCoverUrl": true
+    },
+    {
+      "id": "zidingyi",
+      "title": "自定义",
+      "year": 2009,
+      "type": "studio_album",
+      "trackCount": 9,
+      "hasCoverUrl": true
+    },
+    {
+      "id": "xunwuqishi",
+      "title": "寻雾启示",
+      "year": 2010,
+      "type": "studio_album",
+      "trackCount": 9,
+      "hasCoverUrl": true
+    },
+    {
+      "id": "sugelameiyoudi",
+      "title": "苏格拉没有底",
+      "year": 2011,
+      "type": "studio_album",
+      "trackCount": 10,
+      "hasCoverUrl": true
+    },
+    {
+      "id": "mengyouji",
+      "title": "梦游计",
+      "year": 2012,
+      "type": "studio_album",
+      "trackCount": 10,
+      "hasCoverUrl": true
+    },
+    {
+      "id": "buruchichaqu",
+      "title": "不如吃茶去",
+      "year": 2014,
+      "type": "studio_album",
+      "trackCount": 9,
+      "hasCoverUrl": true
+    },
+    {
+      "id": "qingnianwanbao",
+      "title": "青年晚报",
+      "year": 2016,
+      "type": "studio_album",
+      "trackCount": 9,
+      "hasCoverUrl": true
+    },
+    {
+      "id": "xunbaoyouxi",
+      "title": "寻宝游戏",
+      "year": 2018,
+      "type": "studio_album",
+      "trackCount": 9,
+      "hasCoverUrl": true
+    },
+    {
+      "id": "huxizhiye",
+      "title": "呼吸之野",
+      "year": 2021,
+      "type": "studio_album",
+      "trackCount": 10,
+      "hasCoverUrl": true
+    },
+    {
+      "id": "anbocaixiang",
+      "title": "安泊猜想",
+      "year": 2026,
+      "type": "studio_album",
+      "trackCount": 9,
+      "hasCoverUrl": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "storekeeperModel": "/models/storekeeper.glb?v=carry2",
+  "storekeeperScale": 1.0,
+  "storekeeperYOffset": 0,
+  "storekeeperRotationY": 0,
+  "gromitModel": "/models/gromit.glb?v=alive1",
+  "gromitScale": 1.12,
+  "gromitYOffset": 0.0,
+  "gromitRotationY": 0
+}

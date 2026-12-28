@@ -1,0 +1,30 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Large raw backups & exported demo videos (exceed GitHub 100MB limit)
+assets-backup/
+demo/*.mp4
+demo/*.webm
+
+# Logs & editor files
+logs/
+*.log
+npm-debug.log*
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment secrets
+.env
+.env.*
+!.env.example
