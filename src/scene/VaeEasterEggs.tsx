@@ -12,33 +12,33 @@ function createPurpleScarfTexture(): THREE.CanvasTexture {
   const ctx = c.getContext('2d')!;
 
   const grad = ctx.createLinearGradient(0, 0, 256, 512);
-  grad.addColorStop(0, '#7c4dff');
-  grad.addColorStop(0.5, '#6b3fd9');
-  grad.addColorStop(1, '#582fb8');
+  grad.addColorStop(0, '#c46bff');
+  grad.addColorStop(0.5, '#a855f7');
+  grad.addColorStop(1, '#9333ea');
   ctx.fillStyle = grad;
   ctx.fillRect(0, 0, 256, 512);
 
-  // Fine cozy vertical rib-knit texture + subtle horizontal wool heather
+  // Fine cozy vertical rib-knit texture + subtle horizontal wool heather (true plum/lavender purple!)
   for (let x = 0; x < 256; x += 8) {
-    ctx.fillStyle = x % 16 === 0 ? 'rgba(255,255,255,0.09)' : 'rgba(28,12,62,0.14)';
+    ctx.fillStyle = x % 16 === 0 ? 'rgba(248,225,255,0.16)' : 'rgba(82,18,128,0.14)';
     ctx.fillRect(x, 0, 4, 512);
   }
   for (let y = 0; y < 512; y += 6) {
-    ctx.fillStyle = y % 12 === 0 ? 'rgba(225,205,255,0.06)' : 'rgba(30,15,65,0.07)';
+    ctx.fillStyle = y % 12 === 0 ? 'rgba(245,215,255,0.09)' : 'rgba(78,16,120,0.08)';
     ctx.fillRect(0, y, 256, 2);
   }
 
   // Subtle woven cream-lavender accent stripe near hem + miniature "VAE" stitched patch
-  ctx.fillStyle = 'rgba(233, 213, 255, 0.45)';
+  ctx.fillStyle = 'rgba(245, 226, 255, 0.65)';
   ctx.fillRect(0, 428, 256, 10);
   ctx.fillRect(0, 446, 256, 4);
 
-  ctx.fillStyle = '#f3e8ff';
+  ctx.fillStyle = '#faf5ff';
   ctx.fillRect(142, 376, 86, 36);
-  ctx.strokeStyle = '#c4b5fd';
+  ctx.strokeStyle = '#d8b4fe';
   ctx.lineWidth = 2;
   ctx.strokeRect(145, 379, 80, 30);
-  ctx.fillStyle = '#4c1d95';
+  ctx.fillStyle = '#6b21a8';
   ctx.font = '700 18px Georgia, serif';
   ctx.textAlign = 'center';
   ctx.fillText('VAE', 185, 400);
@@ -248,11 +248,11 @@ const WallScarfAndFedoraRack: React.FC = () => {
         <mesh position={[0, 0.01, 0]} rotation={[0.15, 0, 0]} castShadow>
           <torusGeometry args={[0.048, 0.032, 10, 20]} />
           <meshStandardMaterial
-            color="#7c4dff"
+            color="#ffffff"
             map={scarfTex}
-            emissive="#8b5cf6"
-            emissiveIntensity={isVioletGlowing ? 0.42 : 0.08}
-            roughness={0.92}
+            emissive="#a855f7"
+            emissiveIntensity={isVioletGlowing ? 0.52 : 0.22}
+            roughness={0.88}
           />
         </mesh>
 
@@ -262,22 +262,22 @@ const WallScarfAndFedoraRack: React.FC = () => {
           <mesh position={[-0.032, -0.34, -0.012]} rotation={[0.04, 0.06, -0.045]} castShadow>
             <boxGeometry args={[0.135, 0.64, 0.026]} />
             <meshStandardMaterial
-              color="#7442eb"
+              color="#ffffff"
               map={scarfTex}
-              emissive="#8b5cf6"
-              emissiveIntensity={isVioletGlowing ? 0.38 : 0.06}
-              roughness={0.93}
+              emissive="#9333ea"
+              emissiveIntensity={isVioletGlowing ? 0.48 : 0.20}
+              roughness={0.9}
             />
           </mesh>
           {/* Front Shorter Tail showing the embroidered "VAE" tag */}
           <mesh position={[0.034, -0.27, 0.018]} rotation={[0.06, -0.08, 0.055]} castShadow>
             <boxGeometry args={[0.138, 0.50, 0.026]} />
             <meshStandardMaterial
-              color="#8657ff"
+              color="#ffffff"
               map={scarfTex}
-              emissive="#a78bfa"
-              emissiveIntensity={isVioletGlowing ? 0.45 : 0.08}
-              roughness={0.92}
+              emissive="#a855f7"
+              emissiveIntensity={isVioletGlowing ? 0.55 : 0.24}
+              roughness={0.88}
             />
           </mesh>
           {/* Individual Soft Violet Fringe Tassels on Both Ends */}
@@ -285,11 +285,11 @@ const WallScarfAndFedoraRack: React.FC = () => {
             <group key={i}>
               <mesh position={[-0.048 + fx, -0.695, -0.008]} rotation={[0, 0, -0.04]}>
                 <cylinderGeometry args={[0.006, 0.004, 0.075, 6]} />
-                <meshStandardMaterial color="#c4b5fd" roughness={0.9} />
+                <meshStandardMaterial color="#d8b4fe" emissive="#a855f7" emissiveIntensity={0.14} roughness={0.88} />
               </mesh>
               <mesh position={[0.046 + fx, -0.555, 0.022]} rotation={[0, 0, 0.05]}>
                 <cylinderGeometry args={[0.006, 0.004, 0.07, 6]} />
-                <meshStandardMaterial color="#d8b4fe" roughness={0.9} />
+                <meshStandardMaterial color="#e9d5ff" emissive="#c084fc" emissiveIntensity={0.16} roughness={0.88} />
               </mesh>
             </group>
           ))}

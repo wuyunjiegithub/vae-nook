@@ -911,7 +911,7 @@ const UmbrellaPatioTable: React.FC<{
         color="#fff2cc"
         emissive="#ffbb55"
         emissiveIntensity={lightsOn ? 2.4 : 0.1}
-        toneMapped={!lightsOn}
+        toneMapped={false}
       />
     </mesh>
     {[-0.66, 0.66].map((cz) => (
@@ -971,7 +971,7 @@ const AntiqueStreetLamp: React.FC<{
           color={lightsOn ? '#fff2cc' : '#dce4ee'}
           emissive={lightsOn ? '#ffbe66' : '#000000'}
           emissiveIntensity={lightsOn ? 2.5 : 0}
-          toneMapped={!lightsOn}
+          toneMapped={false}
         />
       </mesh>
       <mesh position={[0, -0.16, 0]}>
@@ -1150,7 +1150,7 @@ const WeatherAndSeasonParticles: React.FC<{
             color={SEASON_PALETTES[season].particle}
             transparent
             opacity={season === 'summer' ? 0.92 : 0.84}
-            toneMapped={season !== 'summer'}
+            toneMapped={false}
           />
         </instancedMesh>
       )}

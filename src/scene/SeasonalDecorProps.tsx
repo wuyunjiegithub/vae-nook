@@ -192,7 +192,7 @@ const WinterFestivePine: React.FC<{ position: [number, number, number]; lightsOn
           color="#ffe999"
           emissive="#ffbf47"
           emissiveIntensity={lightsOn ? 2.6 : 0.6}
-          toneMapped={!lightsOn}
+          toneMapped={false}
         />
       </mesh>
       {bulbs.map((bp, i) => (
@@ -202,7 +202,7 @@ const WinterFestivePine: React.FC<{ position: [number, number, number]; lightsOn
             color={i % 2 === 0 ? '#fff2c2' : '#ff8c7a'}
             emissive={i % 2 === 0 ? '#ffbd55' : '#ff6b57'}
             emissiveIntensity={lightsOn ? 2.3 : 0.25}
-            toneMapped={!lightsOn}
+            toneMapped={false}
           />
         </mesh>
       ))}

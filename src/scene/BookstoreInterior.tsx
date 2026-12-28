@@ -771,7 +771,7 @@ const EastAudioAndNewsLounge: React.FC = () => {
                 color="#fcd38a"
                 emissive="#f59e0b"
                 emissiveIntensity={isPlaying ? 2.2 : 0.35}
-                toneMapped={!isPlaying}
+                toneMapped={false}
               />
             </mesh>
           ))}

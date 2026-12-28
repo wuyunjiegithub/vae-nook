@@ -172,7 +172,7 @@ export const FarSidewalkLamp: React.FC<{
           color={lightsOn ? '#fff2cc' : '#dce6f2'}
           emissive={lightsOn ? '#ffbe66' : '#000000'}
           emissiveIntensity={lightsOn ? 2.6 : 0}
-          toneMapped={!lightsOn}
+          toneMapped={false}
         />
       </mesh>
     </group>
@@ -198,7 +198,7 @@ const RetroVendingMachine: React.FC<{
         color="#f0f8ff"
         emissive="#ccebff"
         emissiveIntensity={lightsOn ? 1.55 : 0.32}
-        toneMapped={!lightsOn}
+        toneMapped={false}
       />
     </mesh>
     {/* Tiny Colorful Drink Cans inside Display */}
@@ -274,7 +274,7 @@ const RetroBusStopShelter: React.FC<{
           color="#fff4db"
           emissive="#ffd28a"
           emissiveIntensity={lightsOn ? 1.45 : 0.25}
-          toneMapped={!lightsOn}
+          toneMapped={false}
         />
       </mesh>
     </group>
@@ -376,7 +376,7 @@ const OppositeCornerShop: React.FC<{
           color={lightsOn ? '#ffefc9' : '#c9e0f2'}
           emissive={palette.glow}
           emissiveIntensity={lightsOn ? 1.55 : 0.14}
-          toneMapped={!lightsOn}
+          toneMapped={false}
           roughness={0.18}
         />
       </mesh>
@@ -412,7 +412,7 @@ const OppositeCornerShop: React.FC<{
           color="#fff7e6"
           emissive={palette.glow}
           emissiveIntensity={lightsOn ? 1.35 : 0.18}
-          toneMapped={!lightsOn}
+          toneMapped={false}
         />
       </mesh>
 
@@ -434,7 +434,7 @@ const OppositeCornerShop: React.FC<{
                 color="#ff6b52"
                 emissive="#ff5238"
                 emissiveIntensity={lightsOn ? 2.2 : 0.25}
-                toneMapped={!lightsOn}
+                toneMapped={false}
               />
             </mesh>
           </group>

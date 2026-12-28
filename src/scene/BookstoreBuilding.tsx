@@ -83,7 +83,7 @@ const WarmFairyLights: React.FC<{ lightsOn: boolean }> = ({ lightsOn }) => {
             color={lightsOn ? '#fff4d4' : '#ded6c8'}
             emissive={lightsOn ? '#ffc15e' : '#000000'}
             emissiveIntensity={lightsOn ? 2.5 : 0}
-            toneMapped={!lightsOn}
+            toneMapped={false}
           />
         </mesh>
       ))}
@@ -428,7 +428,7 @@ export const BookstoreBuilding: React.FC = () => {
             color="#fff2cc"
             emissive="#ffbb55"
             emissiveIntensity={lightsOn ? 2.0 : 0}
-            toneMapped={!lightsOn}
+            toneMapped={false}
           />
         </mesh>
       </group>
@@ -671,7 +671,7 @@ export const BookstoreBuilding: React.FC = () => {
                   color="#fff4d6"
                   emissive="#ffbd59"
                   emissiveIntensity={lightsOn ? 2.5 : 0.28}
-                  toneMapped={!lightsOn}
+                  toneMapped={false}
                   roughness={0.22}
                 />
               </mesh>
@@ -747,7 +747,7 @@ export const BookstoreBuilding: React.FC = () => {
                       color="#fff5da"
                       emissive="#ffbf5c"
                       emissiveIntensity={lightsOn ? 2.2 : 0.35}
-                      toneMapped={!lightsOn}
+                      toneMapped={false}
                     />
                   </mesh>
                 </group>
@@ -903,7 +903,7 @@ export const BookstoreBuilding: React.FC = () => {
                 emissiveMap={wordmarkTex}
                 emissive={lightsOn ? '#ffe4ad' : '#3a2f26'}
                 emissiveIntensity={lightsOn ? 1.45 : 0.15}
-                toneMapped={!lightsOn}
+                toneMapped={false}
                 roughness={0.4}
               />
             </mesh>
@@ -1116,7 +1116,7 @@ export const BookstoreBuilding: React.FC = () => {
                     color="#ffe9bc"
                     emissive="#ffbb5c"
                     emissiveIntensity={lightsOn ? 1.4 : 0.15}
-                    toneMapped={!lightsOn}
+                    toneMapped={false}
                   />
                 </mesh>
               </group>
@@ -1162,7 +1162,7 @@ export const BookstoreBuilding: React.FC = () => {
                   color="#ffebc2"
                   emissive="#ffba5c"
                   emissiveIntensity={lightsOn ? 1.45 : 0.18}
-                  toneMapped={!lightsOn}
+                  toneMapped={false}
                 />
               </mesh>
             </group>
