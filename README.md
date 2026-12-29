@@ -7,6 +7,7 @@
 [![Three.js](https://img.shields.io/badge/Three.js-R3F-000000?logo=threedotjs&logoColor=white)](https://threejs.org/)
 [![Vite](https://img.shields.io/badge/Vite-6.4-646cff?logo=vite&logoColor=white)](https://vite.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38bdf8?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ![深夜书店 · Vae Nook 深夜秋雨全景](docs/images/01-hero-midnight-rain.png)
 
@@ -162,7 +163,9 @@ npm run pull-data
 
 ---
 
-## 📄 致谢与声明
+## 📄 开源协议与版权声明
 
-- 本项目为个人学习与爱好驱动的非商业 3D 交互式音乐书店项目，致敬许嵩（Vae）的音乐与文字作品。
-- 所有音乐作品版权、专辑封面与摄影写真均归原作者及相关版权方所有；请支持正版音乐平台与实体专辑。
+- **代码开源协议（仅限代码）**：本仓库中的项目源代码（前端界面、Three.js 3D 场景、脚本与配置文件等）基于 [MIT License](LICENSE) 开源。
+- **第三方内容版权归属**：项目中涉及的许嵩（Vae）所有**音乐作品、专辑/单曲封面、摄影写真、海报、歌词及文字随笔**等相关素材的版权，均归原作者及原权利方（唱片公司、词曲版权方、出版方等）所有，**不包含在 MIT 开源许可范围内**，亦不代表任何二次分发或商业使用授权。
+- **仓库不含音频文件**：本仓库**不包含任何完整或片段音频文件**（无 `.mp3` / `.flac` / `.wav` 等音轨资源）。公开曲目元数据、封面链接及 30 秒试听源均实时引用自 Apple iTunes Public API，歌词来自 LRCLIB 公开接口；如需完整播放，仅支持用户在本地浏览器中自行挂载个人珍藏的正版音频文件（纯本地读取，不上传服务器）。
+- **非商业性质与侵权处理**：本项目为个人学习、技术探索与粉丝致敬驱动的非商业 3D 交互体验，不涉及任何商业盈利，请支持正版音乐平台与实体专辑。如任何权利方认为本仓库中的海报图片、歌词数据或文字摘录存在侵权疑虑，请通过 GitHub Issue 联系仓库维护者，核实后将第一时间移除或替换。
